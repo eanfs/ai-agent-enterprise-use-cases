@@ -4,9 +4,10 @@
 
 | 日期 | 文件 | 条数／备注 |
 |------|------|-----------|
+| 2026-12-01 | [2026-12-01.md](daily/2026-12-01.md) | 4 条（agentusecases 4，11-30 批次；Telegram 无收录） |
 | 2026-11-30 | [2026-11-30.md](daily/2026-11-30.md) | 7 条（agentusecases 7，11-29 批次；Telegram 无收录） |
 | 2026-11-29 | [2026-11-29.md](daily/2026-11-29.md) | 9 条（agentusecases 9，11-28 批次；Telegram 无收录） |
-| 2026-11-28 | [2026-11-28.md](daily/2026-11-28.md) | 9 条（agentusecases 8，11-27 批次；Telegram 1） |
+| 2026-11-28 | [2026-11-28.md](daily/2026-11-28.md) | 9 条（agentusecases 8，11-27 批次；Telegram 无收录） |
 | 2026-11-27 | [2026-11-27.md](daily/2026-11-27.md) | 8 条（agentusecases 8，11-26 批次；Telegram 无收录） |
 | 2026-11-26 | [2026-11-26.md](daily/2026-11-26.md) | 16 条（Telegram 10 + agentusecases 6；补录 11-24/11-25 批次） |
 | 2026-11-24 | [2026-11-24.md](daily/2026-11-24.md) | 5 条（Telegram 3 + agentusecases 2） |
