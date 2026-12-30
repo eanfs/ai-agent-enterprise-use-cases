@@ -4,6 +4,7 @@
 
 | 日期 | 文件 | 条数／备注 |
 |------|------|-----------|
+| 2026-12-30 | [2026-12-30.md](daily/2026-12-30.md) | 1 条（Telegram 1；agentusecases 无新增） |
 | 2026-12-29 | [2026-12-29.md](daily/2026-12-29.md) | 1 条（Telegram 1；agentusecases 无新增） |
 | 2026-12-28 | [2026-12-28.md](daily/2026-12-28.md) | 1 条（Telegram 1；agentusecases 无新增） |
 | 2026-12-25 | [2026-12-25.md](daily/2026-12-25.md) | 3 条（Telegram 3；agentusecases 无新增） |
